@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Disney API & Firebase Firestore</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>✨ Favoritos Disney da Turma</h1>
+    <p>Consumo de API Externa & Cloud Firestore em Tempo Real</p>
+  </header>
+
+  <div class="container">
+    <section class="search-section">
+      <div class="input-group">
+        <input type="text" id="user-name" placeholder="Seu nome (ex: Ana)">
+        <input type="text" id="search-input" placeholder="Nome do personagem em inglês (ex: Elsa)">
+        <button id="btn-search">Pesquisar</button>
+      </div>
+      <p id="status-text" class="status-msg"></p>
+    </section>
+
+    <section id="card-result" class="card-result">
+      <img id="char-img" src="" alt="Foto do Personagem">
+      <div class="card-info">
+        <h2 id="char-name">Nome do Personagem</h2>
+        <p><strong>Aparições em Filmes:</strong></p>
+        <ul id="char-films"></ul>
+        <button id="btn-favorite" class="btn-fav">⭐ Favoritar</button>
+      </div>
+    </section>
+
+    <section class="favorites-section">
+      <h3>⭐ Favoritos da Turma (Sincronizado na Nuvem)</h3>
+      <div id="grid-favorites" class="grid-favorites">
+        </div>
+    </section>
+  </div>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
